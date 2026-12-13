@@ -23,10 +23,19 @@ Playtest 2026-12-13. No passwords in the log the page reads.
    meta refresh. After this page replaces an older refresh page, reload once.
 4. `GET /events` is `text/event-stream`. Poll `play-console.txt` about every
    0.2s and send JSON of the rendered HTML only when that HTML changes. Keep
-   the last 500 lines. HTML-escape each line.
+   the last 500 lines. HTML-escape text. Do not escape it a second time after
+   painting spans.
 5. Lines that start with `>> ` are sent commands. Render them as gold `.cmd`
-   spans. The header should say the page updates when a command is sent or the
-   screen changes.
+   spans and reset colour state. The header should say the page updates when a
+   command is sent or the screen changes.
+6. Keep SGR sequences (ESC codes that end in `m`) in the play log. The page
+   turns them into inline CSS: 16 colours, bold, 256-colour (`38;5` / `48;5`)
+   and truecolour (`38;2` / `48;2`). Colour state carries across lines until a
+   command line. Discworld resets with `0`, `39`, `49`, and `0;10` between
+   glyphs (map marks, weather, exits, bold `Hint:`). Lift black (`30`) so it
+   stays readable on the dark page. `term xterm256` is the setting the ribbon
+   hint names when the client can paint 256 colours. Strip non-SGR escapes.
+   Still strip all escapes before matching game text for commands.
 
 ## Do not
 

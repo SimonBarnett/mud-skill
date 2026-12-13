@@ -59,6 +59,13 @@ room paths that were not walked.
     `press return` and a line split as `return to` then `continue`, and the next
     command is eaten. Send one blank line for `return to continue`, `press
     return`, or `h for help`.
+13. Ribbon corner of the square (north of Johnny Beegud): `look ribbons`, then
+    `look blue ribbon`, `look green ribbon`, `look red ribbon`, `look yellow
+    ribbon`, `look magenta ribbon`, and `look cyan ribbon`. Green says
+    `options colour`. Red is about changing those settings. Yellow names the
+    common colours and client depths. Magenta names bold and `b_red` style
+    backgrounds. Cyan says `colours list` and `term network`, `term xterm256`,
+    or `term ansi` when the list looks wrong.
 
 ## Do not
 

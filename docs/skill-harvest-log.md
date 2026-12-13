@@ -203,3 +203,9 @@ Saved-character play on plain TCP port 4242 (menu N). No password in this log.
 New skills: `discworld-pumpkin-town`, `mud-spectator`. Pointers in `mud-skill`, `discworld-character-creation`, and `harvest-mud-skill`.
 
 Workers do not stamp UAT.
+
+## 2026-12-13 — spectator ANSI colour
+
+The play log keeps SGR sequences. `tools/spectator.py` paints them (16-colour, bold, 256-colour, truecolour) instead of showing the raw codes. Ribbon corner: look each named ribbon; `term xterm256` when the page can paint 256 colours. Still strip escapes before matching command text.
+
+Workers do not stamp UAT.

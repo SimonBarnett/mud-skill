@@ -5,6 +5,7 @@ Run from the session directory that contains play-console.txt:
 Then open http://127.0.0.1:8765/ or http://localhost:8765/.
 """
 import json
+import re
 import socket
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -50,22 +51,119 @@ source.onmessage = (event) => {
 """
 
 
+def escape(text: str) -> str:
+    return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+# 16-colour plus bright. Black is lifted so it stays visible on the dark page.
+FG = {
+    30: "#5c564c", 31: "#e07060", 32: "#7dba6a", 33: "#e6c15a",
+    34: "#7aa2e3", 35: "#c58ad4", 36: "#6ec4c4", 37: "#e8e2d6",
+    90: "#8a8478", 91: "#ff8b7a", 92: "#9be08a", 93: "#ffe08a",
+    94: "#a9c4ff", 95: "#e2b0f0", 96: "#9aeeee", 97: "#ffffff",
+}
+BG = {
+    40: "#1a1814", 41: "#6a2820", 42: "#244820", 43: "#6a5418",
+    44: "#1c3058", 45: "#4a2858", 46: "#1a4848", 47: "#3a3830",
+    100: "#2a2824", 101: "#8a3830", 102: "#346830", 103: "#8a7428",
+    104: "#2c4070", 105: "#6a3870", 106: "#2a5858", 107: "#5a5850",
+}
+TOKEN = re.compile(r"\x1b\[([0-9;]*)m|(?<![A-Za-z0-9])((?:\d{1,3};)*\d{1,3})m")
+
+
+def xterm(n):
+    if n < 16:
+        base = [30, 31, 32, 33, 34, 35, 36, 37, 90, 91, 92, 93, 94, 95, 96, 97]
+        return FG[base[n]]
+    if n < 232:
+        n -= 16
+        r, g, b = n // 36, (n // 6) % 6, n % 6
+        step = (0, 95, 135, 175, 215, 255)
+        return "#%02x%02x%02x" % (step[r], step[g], step[b])
+    grey = 8 + (n - 232) * 10
+    return "#%02x%02x%02x" % (grey, grey, grey)
+
+
+def apply_sgr(params, fg, bg, bold):
+    parts = [int(p) for p in params.split(";") if p != ""] or [0]
+    i = 0
+    while i < len(parts):
+        code = parts[i]
+        if code == 0:
+            fg, bg, bold = None, None, False
+        elif code == 1:
+            bold = True
+        elif code == 22:
+            bold = False
+        elif code == 39:
+            fg = None
+        elif code == 49:
+            bg = None
+        elif code in FG:
+            fg = FG[code]
+        elif code in BG:
+            bg = BG[code]
+        elif code in (38, 48) and i + 1 < len(parts):
+            if parts[i + 1] == 5 and i + 2 < len(parts):
+                colour = xterm(parts[i + 2])
+                i += 2
+            elif parts[i + 1] == 2 and i + 4 < len(parts):
+                colour = "#%02x%02x%02x" % (parts[i + 2], parts[i + 3], parts[i + 4])
+                i += 4
+            else:
+                i += 1
+                continue
+            if code == 38:
+                fg = colour
+            else:
+                bg = colour
+        i += 1
+    return fg, bg, bold
+
+
+def paint(text, fg, bg, bold):
+    style = []
+    if fg:
+        style.append("color:" + fg)
+    if bg:
+        style.append("background:" + bg)
+    if bold:
+        style.append("font-weight:bold")
+    body = escape(text)
+    if not style or not body:
+        return body
+    return '<span style="%s">%s</span>' % (";".join(style), body)
+
+
+def colourise(text, state):
+    out = []
+    pos = 0
+    for match in TOKEN.finditer(text):
+        out.append(paint(text[pos:match.start()], state["fg"], state["bg"], state["bold"]))
+        params = match.group(1) if match.group(1) is not None else match.group(2)
+        state["fg"], state["bg"], state["bold"] = apply_sgr(
+            params, state["fg"], state["bg"], state["bold"]
+        )
+        pos = match.end()
+    out.append(paint(text[pos:], state["fg"], state["bg"], state["bold"]))
+    return "".join(out)
+
+
 def render_log() -> str:
     if not LOG.exists():
         return "(waiting for the game)"
     text = LOG.read_text(encoding="utf-8", errors="replace")
+    lines = text.splitlines()[-500:]
+    state = {"fg": None, "bg": None, "bold": False}
     parts = []
-    for line in text.splitlines():
+    for line in lines:
         if line.startswith(">> "):
-            parts.append(f'<span class="cmd">{escape(line)}</span>')
+            parts.append('<span class="cmd">%s</span>' % escape(line))
+            state = {"fg": None, "bg": None, "bold": False}
         else:
-            parts.append(escape(line))
-    body = "\n".join(parts[-500:])
+            parts.append(colourise(line, state))
+    body = "\n".join(parts)
     return body or "(waiting for the game)"
-
-
-def escape(text: str) -> str:
-    return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
 class Handler(BaseHTTPRequestHandler):
