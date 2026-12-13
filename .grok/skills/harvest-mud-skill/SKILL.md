@@ -38,6 +38,8 @@ Route facts to the right skill file:
 | Currency and changers | `discworld-money-currency` |
 | Carriages, portals, travel | `discworld-travel-transport` |
 | Taskmaster, advance, XP | `discworld-skills-experience` |
+| Pumpkin Town newbie area and the one-way door | `discworld-pumpkin-town` |
+| Live spectator page for the play log | `mud-spectator` |
 | Harvest ritual itself | this file |
 
 Fleet-wide CAST IRON routing table: `SimonBarnett/agentic_build` skill `harvest-agent-skills`.

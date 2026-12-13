@@ -189,3 +189,17 @@ Edited `discworld-location-mended-drum`, `discworld-skills-experience`, and
 `discworld-money-currency`. Source: GitHub issues #88–#92.
 
 Workers do not stamp UAT.
+
+## 2026-12-13 — Pumpkin Town and spectator page
+
+Saved-character play on plain TCP port 4242 (menu N). No password in this log.
+
+- Menu N starts in Pumpkin Town. The travel-agency glowing door and `choose` leave town forever. `info` lists the nations and is safe.
+- Combat Crib pumpkin is in the shed, not down in the morgue. A farmer may take the fallen pumpkin before bury.
+- `rescue beetle` moved score from neutral to barely good to good. Sek wants a hand or heart cut from a corpse with a sharp weapon held.
+- Pager must also match `press return` and a split `return to` / `continue`. Command files are UTF-8 with no BOM.
+- Spectator: `tools/spectator.py`, dual-stack port 8765, SSE `/events` (not a timed refresh), gold `>> ` command lines, last 500 lines.
+
+New skills: `discworld-pumpkin-town`, `mud-spectator`. Pointers in `mud-skill`, `discworld-character-creation`, and `harvest-mud-skill`.
+
+Workers do not stamp UAT.
