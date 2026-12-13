@@ -37,10 +37,17 @@ Surfaces: **fight, guild** (#23, #26).
 - Ask human before pushing primaries past comfort budget.
 - Prefer **`advance`** over **`teach`** for cost when guild allows (public player guides).
 
+## LOCKED — Dotted skill names and money (Palace Guard lobby)
+
+1. `advance melee` fails: "The skill melee does not exist." Use `advance fighting.melee`. `cost fighting` prints the tree and the xp pool.
+2. A child skill stays locked until the parent is high enough: "You are not at a high enough level in fighting.melee to advance fighting.melee.mace yet." Same shape for `fighting.special.tactics` and `fighting.defence.parrying`.
+3. No money: "Due to your lack of money, the guild cannot train you in <skill>: it would have cost you Np for a single level." `cost <skill>` shows xp and pence before you spend. Hatchett in the lobby accepted `advance` and `cost` without a separate trainer room.
+4. Raising a child can also raise the parent level shown on `cost fighting`.
+
 ## UNKNOWN
 
 - Optimal primary mix per specialisation — character-specific.
-- Guild level gates for advanced fighting skills — read live guild help.
+- Exact parent level that unlocks each leaf — the game only said "not high enough" at melee 9, defence 9, and special 6.
 
 ## Do not
 

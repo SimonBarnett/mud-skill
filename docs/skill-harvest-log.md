@@ -209,3 +209,13 @@ Workers do not stamp UAT.
 The play log keeps SGR sequences. `tools/spectator.py` paints them (16-colour, bold, 256-colour, truecolour) instead of showing the raw codes. Ribbon corner: look each named ribbon; `term xterm256` when the page can paint 256 colours. Still strip escapes before matching command text.
 
 Workers do not stamp UAT.
+
+## 2026-12-13 — Palace Guard join, advance names, Filigree shop
+
+After the one-way door into the Mended Drum. No password in this log.
+
+- Palace Guard lobby route and `join` / `yes` in `discworld-guild-warrior`. Do not go south into the Assassins. Guide page 4 is `open guide to page 4` then `read guide`.
+- `advance melee` does not exist. Use `advance fighting.melee`. Child skills wait on the parent. No money names the pence cost. In `discworld-fight-skills-advance`.
+- Filigree general shop is south of the four-exit dog room. `unhold` then `sell` for a spare of a held item. `value all` before selling worn kit. In `discworld-shop-general`.
+
+Workers do not stamp UAT.

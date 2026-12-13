@@ -26,9 +26,18 @@ No invented host, port, or credentials.
 6. LOCKED — Greg newbie combat (`discworld-fight-newbie-greg`); primaries follow spec.
 7. LOCKED — Full numbered playbook in `discworld-mud` warrior section.
 
+## LOCKED — Palace Guard lobby (seen leaving Pumpkin Town)
+
+1. Travel door `choose morpork ankh-morpork` then `enter door` lands in the Mended Drum. One way. Do not start a fight in the Drum.
+2. East along Filigree Street. At the corner whose only exits are northeast and west, go northeast. South from that corner fails. Do not go south into the Assassins' Guild shadow (exits southwest, east, and south).
+3. East onto Peasant Parade (palace front). Then south and southeast along the palace wall, past the post office, to the corner with exits northwest and east (fat troll child). East until the exits are northeast and west. Northeast, northwest to the palace gate, southwest into the headquarters.
+4. Robert Hatchett stands on the desk. `join` then `yes` once. One guild and one specialisation. Palace Guard is the Ankh-Morpork warriors spec. The open Palace Guard Guide says avoid the Shades east of Cockbill Street.
+5. Guide page 4: `open guide to page 4` then `read guide`. `read 4 in guide` fails ("page is too big"). Page 4 lists the leaf skills (mace, sword, parrying, tactics, and the rest).
+
 ## UNKNOWN
 
 - Optimal weapon pair per spec — character build.
+- Citizenship versus Morpork nationality. The guide says leaders must be citizens. `choose` set nationality only.
 
 ## Do not
 

@@ -36,6 +36,13 @@ Surfaces: **shop, location** (#23, #26 FIX).
 3. `buy` only what human approves; keep travel rations before carriages (`discworld-travel-transport`).
 4. General stores buy loot for less than fences — `discworld-shop-pawn-trade` / Making money wiki.
 
+## LOCKED — Filigree Street general shop (seen)
+
+1. Thee Filigree Street General Shoppe is south of the Filigree room with four exits (west, east, north, south), the one with dogs and gnolls. One exit: north.
+2. `sell <item>` refuses what you are holding or wearing ("You decide not to sell the dagger, because you are wearing or holding it") and then says you have nothing to sell, even when a spare is in the bag. `unwield dagger` failed ("Try something else"). `unhold dagger` put it down. A second `sell dagger` sold the spare. `hold dagger` took the one that was left.
+3. `value all` in the shop lists what it will pay. A burnt torch, writing paper, the Palace Guard voucher, the cap, and the sash were not worth enough. `sell writing paper` still answered about the voucher. `remove gloves` then `sell gloves` sold the gloves.
+4. Do not sell the held weapon you mean to train (mace for Palace Guard `fighting.melee.mace`).
+
 ## UNKNOWN
 
 - Live stock counts — room text only.
