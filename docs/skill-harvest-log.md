@@ -228,3 +228,12 @@ No password in this log.
 - Dodging and parrying at Hatchett, the lack-of-experience line, and `score` showing experience left. One level each of sword, heavy-sword, flail, axe, polearm, and dagger. In `discworld-fight-skills-advance`.
 
 Workers do not stamp UAT.
+
+## 2026-12-14 — Satchel, Filigree sell, Opera rear
+
+No password in this log. Quiet Leader was not completed.
+
+- Satchel pockets refuse heavy pieces. Too many loose items fumble one. `sell` ignores the satchel until `get <item> from satchel`. The Filigree general shop can be full, and some shoes are not worth enough. Krazzander's shop answers `What?` to `sell`. In `discworld-shop-general`.
+- Opera House rear room on the northeast of Pseudopolis Yard, and the Cheapside to Contract Bridge to Brewer Street to Lower Broadway walk. Do not go west into the Shades from Attic Bee. In `discworld-city-ankh-morpork`.
+
+Workers do not stamp UAT.

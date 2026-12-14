@@ -57,7 +57,8 @@ Move only on a direction in the `obvious exits` line. A compass word that appear
 ## UNKNOWN
 
 - Live quest NPC rooms and festival closures — session-specific.
-- Quiet Leader was not finished. Do not lock a destination until the game completes it.
+- Quiet Leader was not finished. The rear of the Ankh-Morpork Opera House was visited: northeastern Pseudopolis Yard, stage door to the south, exits north, east, west and southeast. Standing there without the mime did not print a completion line. Do not lock the quest as done until that line appears.
+- Isle of Gods from the Cheapside / Filigree junction: north to the end of Cheapside, north onto Rime Street, north across Contract Bridge, then Brewer Street toward Lower Broadway (northeast or north only when that word is a listed exit). North from the upper end of Lower Broadway enters Pseudopolis Yard. The Opera House stands in the centre. West off the Short Street / Attic Bee junction is the Shades. Do not take it.
 
 ## Do not
 

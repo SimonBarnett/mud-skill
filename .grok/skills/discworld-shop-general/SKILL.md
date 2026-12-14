@@ -41,7 +41,11 @@ Surfaces: **shop, location** (#23, #26 FIX).
 1. Thee Filigree Street General Shoppe is south of the Filigree room with four exits (west, east, north, south), the one with dogs and gnolls. One exit: north.
 2. `sell <item>` refuses what you are holding or wearing ("You decide not to sell the dagger, because you are wearing or holding it") and then says you have nothing to sell, even when a spare is in the bag. `unwield dagger` failed ("Try something else"). `unhold dagger` put it down. A second `sell dagger` sold the spare. `hold dagger` took the one that was left.
 3. `value all` in the shop lists what it will pay. A burnt torch, writing paper, the Palace Guard voucher, the cap, and the sash were not worth enough. `sell writing paper` still answered about the voucher. `remove gloves` then `sell gloves` sold the gloves.
-4. Do not sell the held weapon you mean to train (mace for Palace Guard `fighting.melee.mace`).
+4. Do not sell the held weapon you mean to train (mace for Palace Guard `fighting.melee.mace`). Do not sell the worn leather shirt. `sell shirt` prefers a carried mail shirt, then refuses the worn leather shirt with "You decide not to sell the leather shirt, because you are wearing or holding it."
+5. `sell` does not see items inside the satchel ("Cannot find ... in your inventory"). `get <item> from satchel`, then `sell <item>`. If the shop refuses, `put <item> in satchel`.
+6. A medium satchel pocket refuses a heavy piece ("too heavy to put in a pocket"). Light clothes (apron, shorts, gloves, some shoes) fit. Carrying too many loose items fumbles one ("Whoops! You tried to carry too many things and fumbled ..."). Pack or sell before the next `get`.
+7. A full shop says "Sorry, the shop is full up and isn't buying items!" A worthless piece says "not worth enough to accept."
+8. Krazzander's Magic Tricks is the south door of the Filigree room with the odd-looking shop (west of the four-exit shop room, toward the Drum). `sell` there prints `What?`. The small north door of the four-exit room (cured head of Queen Shelox) was not entered.
 
 ## UNKNOWN
 
