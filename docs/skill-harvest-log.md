@@ -219,3 +219,12 @@ After the one-way door into the Mended Drum. No password in this log.
 - Filigree general shop is south of the four-exit dog room. `unhold` then `sell` for a spare of a held item. `value all` before selling worn kit. In `discworld-shop-general`.
 
 Workers do not stamp UAT.
+
+## 2026-12-14 — Errand Runner, Sentimentalist, defence leaves
+
+No password in this log.
+
+- Errand Runner easy parcel and the Gimlet delivery, plus Sentimentalist (Roger, colourful north door, lsay then bing). Listed exits only. In `discworld-city-ankh-morpork`.
+- Dodging and parrying at Hatchett, the lack-of-experience line, and `score` showing experience left. One level each of sword, heavy-sword, flail, axe, polearm, and dagger. In `discworld-fight-skills-advance`.
+
+Workers do not stamp UAT.

@@ -45,9 +45,19 @@ Use Kefka DB or wiki for fuller lists — do not treat as exhaustive LOCKED map.
 - Watch, guild legal theft (Thieves' Guild), and illegal acts risk fines/jail —
   heed game messages (`discworld-lore-guild-politics`).
 
+## LOCKED — Two local quests that paid experience
+
+Move only on a direction in the `obvious exits` line. A compass word that appears only in the room prose is not an exit. A bad move prints `What?`, `That doesn't work.`, or `Try something else.`
+
+1. Errand Runner (level 3, 75000 xp and 25 Ankh-Morpork dollars). Post Office on Widdershins Broadway, sorting room through the pine door. `say details`, `say yes`, `say easy`. Do not say `hard` (that parcel leaves the city). `deliver parcel` can redirect. One chain ended at Gimlet's Hole Food Delicatessen: Cable Street near Treacle Mine Road, door south off the street. Success text includes "You have completed the quest Errand Runner".
+2. Sentimentalist (level 1, 15000 xp, grants emote). The palace entrance is the west exit on Turnwise Broadway where the road curves, west of the Maul junction. Follow the bureaucracy corridor west. The fluffy door at the far west end is not the teacher. One room east of that end, the colourful pine door north is Roger's office. `lsay merus in pectum et in aquama`, wait until he asks for a bing, then `bing excitedly roger`.
+
+`quests list uncompleted ankh-morpork` on this client still printed the full uncompleted list. Do not treat that print as an area filter.
+
 ## UNKNOWN
 
 - Live quest NPC rooms and festival closures — session-specific.
+- Quiet Leader was not finished. Do not lock a destination until the game completes it.
 
 ## Do not
 

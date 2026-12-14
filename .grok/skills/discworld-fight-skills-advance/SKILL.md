@@ -44,6 +44,14 @@ Surfaces: **fight, guild** (#23, #26).
 3. No money: "Due to your lack of money, the guild cannot train you in <skill>: it would have cost you Np for a single level." `cost <skill>` shows xp and pence before you spend. Hatchett in the lobby accepted `advance` and `cost` without a separate trainer room.
 4. Raising a child can also raise the parent level shown on `cost fighting`.
 
+## LOCKED — Defence leaves and the experience stop
+
+Hatchett at the Palace Guard entrance accepts these. They are not weapon leaves.
+
+1. `advance fighting.defence.dodging` and `advance fighting.defence.parrying`. With defence already at 10, neither leaf asked for a higher parent. One session took dodging from 11 to 22 and parrying from 12 to 23.
+2. When experience is short the game says: "Your lack of experience prevents you improving <skill>: it would have cost you N xp for a single level." `score` then prints "Your current experience is N". After that session N was 60. Blocking still wanted 237 xp, so nothing else could be bought.
+3. Weapon leaves that took one level at the same desk, before the defence spend: `fighting.melee.sword`, `fighting.melee.heavy-sword`, and `fighting.melee.flail` (9 to 10, 318 xp, 3p); `fighting.melee.axe` and `fighting.melee.polearm` (9 to 10, 530 xp, 6p); `fighting.melee.dagger` (14 to 15, 686 xp, 8p). Mace had already stopped at 81 because the next level wanted 3603 xp.
+
 ## UNKNOWN
 
 - Optimal primary mix per specialisation — character-specific.
