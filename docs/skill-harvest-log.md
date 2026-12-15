@@ -237,3 +237,13 @@ No password in this log. Quiet Leader was not completed.
 - Opera House rear room on the northeast of Pseudopolis Yard, and the Cheapside to Contract Bridge to Brewer Street to Lower Broadway walk. Do not go west into the Shades from Attic Bee. In `discworld-city-ankh-morpork`.
 
 Workers do not stamp UAT.
+
+## 2026-12-15 — play client, torch, Bacchus
+
+No password in this log. Logged off after `Do come again!`.
+
+- `tools/play_session.py` reads host, port, name, and password from `account.txt` in the working directory, redacts the password, keeps SGR, and queues `cmds.txt`. `[[BLANK]]` and `[[QUITSESSION]]` are client words. One listed exit at a time; do not match `west` inside `southwest`. In `mud-play-session`.
+- Filigree `buy torch` (12p). Light only on `It's dark here`. `unhold torch` extinguishes it into inventory, not onto the floor. In `discworld-shop-general`.
+- Sergeant Bacchus is northwest of the dark courtyard, not Hatchett. He refused new commands at special 7, blocking 8, and weapon 7. In `discworld-guild-warrior`.
+
+Workers do not stamp UAT.

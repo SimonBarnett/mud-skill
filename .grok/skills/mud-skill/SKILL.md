@@ -44,6 +44,7 @@ Play the MUD **with** the user. While connected:
 | Mended Drum main bar | `discworld-location-mended-drum` |
 | Pumpkin Town (menu N) | `discworld-pumpkin-town` |
 | Live spectator page | `mud-spectator` |
+| Play client and command queue | `mud-play-session` |
 
 When connected to **Discworld MUD** and room text or the human indicates
 **Ankh-Morpork** (AM), load companion **`discworld-ankh-survival`** before

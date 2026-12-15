@@ -40,6 +40,7 @@ Route facts to the right skill file:
 | Taskmaster, advance, XP | `discworld-skills-experience` |
 | Pumpkin Town newbie area and the one-way door | `discworld-pumpkin-town` |
 | Live spectator page for the play log | `mud-spectator` |
+| Play client, command queue, exit parsing | `mud-play-session` |
 | Harvest ritual itself | this file |
 
 Fleet-wide CAST IRON routing table: `SimonBarnett/agentic_build` skill `harvest-agent-skills`.

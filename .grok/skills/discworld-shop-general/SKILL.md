@@ -46,6 +46,8 @@ Surfaces: **shop, location** (#23, #26 FIX).
 6. A medium satchel pocket refuses a heavy piece ("too heavy to put in a pocket"). Light clothes (apron, shorts, gloves, some shoes) fit. Carrying too many loose items fumbles one ("Whoops! You tried to carry too many things and fumbled ..."). Pack or sell before the next `get`.
 7. A full shop says "Sorry, the shop is full up and isn't buying items!" A worthless piece says "not worth enough to accept."
 8. Krazzander's Magic Tricks is the south door of the Filigree room with the odd-looking shop (west of the four-exit shop room, toward the Drum). `sell` there prints `What?`. The small north door of the four-exit room (cured head of Queen Shelox) was not entered.
+9. `list` at Thee Filigree Street General Shoppe includes a lightable torch. `buy torch` bought one for 12p. A burnt torch already in the satchel does not light. Take the new one with `get lightable torch from satchel`.
+10. Light only when the room says it is dark (`Something.  It's dark here, isn't it?`): `hold torch` then `light torch`. A street lamp or a fully described indoor room is already lit. `unhold torch` there prints `You extinguish the lightable torch.` and `You put down a lightable torch.` The torch is then in inventory, not on the floor: `get torch` says `Cannot find "torch", no match.` `put torch in satchel` stows it. Do not leave it lit in a lit room.
 
 ## UNKNOWN
 
