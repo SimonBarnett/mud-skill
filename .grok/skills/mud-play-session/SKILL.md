@@ -23,7 +23,9 @@ Companion to `mud-skill` and `mud-spectator`. The client is
 3. Append commands with UTF-8 and no BOM. `[[BLANK]]` sends a real blank
    line. `[[QUITSESSION]]` closes the socket without a game command.
    `quit` is a game command. Wait for `Do come again!` before treating
-   the session as closed (`mud-skill`).
+   the session as closed (`mud-skill`). The process can still be running
+   after that line. Append `[[QUITSESSION]]` then, and only then. A clean
+   close is exit 0. Do not start a second client to replace it.
 4. Movement and `quit` wait 4 seconds. Other commands wait 2 seconds.
    Quiet time is 0.4 seconds. Incoming text refreshes a 600 second idle
    timer. If the queue is empty and the screen is quiet, send the next

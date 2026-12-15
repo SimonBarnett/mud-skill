@@ -127,6 +127,7 @@ commands, and/or "restart" to start your heartbeat.
 
 13. LOCKED — Pager line observed: `Read From 1 to 23 of 25 (92%) - return to continue, h for help.` Also seen: `press return`. Send a blank line to continue. Do not send another command or `quit` while that prompt is the latest text. A line split so `return to` and `continue` are not in the same chunk does not match the substring `return to continue`, and the next command is eaten. Match `return to continue`, `press return`, and `h for help`. `h` was not sent. Do not describe what `h` prints.
 14. LOCKED — Guest `quit` with a clear queue: Greco the Departure Gecko, then `But not saving for guests... sorry.`, then `Do come again!`, then EOF. A `>` in the middle of that speech is not the end. Do not close the socket before `Do come again!`. Do not lock the bird-versus-chimera line. If the link drops before the farewell, a `net dead statue of ` can remain. That outcome is `discworld-death-recovery`.
+15. LOCKED — A saved character does not get the guest line. Greco still inspects, then says `Well, everything seems to be in order`, then `Do come again!`. The end marker is still `Do come again!`. After that line the local client can stay up until `[[QUITSESSION]]` is appended (`mud-play-session`). Do not start another client.
 
 UNKNOWN — what `h` prints; whether `stop` or `restart` clears a queue; `chfn` prompts; menu `N`; `here` when a brochure is on the floor; `in` when the tray shows two brochures.
 15. LOCKED — No passwords in logs, commits, or issues.

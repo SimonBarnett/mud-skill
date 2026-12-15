@@ -247,3 +247,11 @@ No password in this log. Logged off after `Do come again!`.
 - Sergeant Bacchus is northwest of the dark courtyard, not Hatchett. He refused new commands at special 7, blocking 8, and weapon 7. In `discworld-guild-warrior`.
 
 Workers do not stamp UAT.
+
+## 2026-12-15 — saved character quit
+
+No password in this log. A skill-level snapshot is not a playbook and was not recorded.
+
+- Saved `quit` still ends on `Do come again!`. Greco says `Well, everything seems to be in order` instead of the guest `not saving for guests` line. The client can stay up after the farewell until `[[QUITSESSION]]`, then exit 0. Do not lock the chimera line. In `mud-skill` and `mud-play-session`.
+
+Workers do not stamp UAT.
