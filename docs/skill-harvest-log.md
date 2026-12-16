@@ -255,3 +255,14 @@ No password in this log. A skill-level snapshot is not a playbook and was not re
 - Saved `quit` still ends on `Do come again!`. Greco says `Well, everything seems to be in order` instead of the guest `not saving for guests` line. The client can stay up after the farewell until `[[QUITSESSION]]`, then exit 0. Do not lock the chimera line. In `mud-skill` and `mud-play-session`.
 
 Workers do not stamp UAT.
+
+## 2026-12-16 — stay in the fight, Filigree pack, palace walk
+
+No password in this log. A skill-level snapshot is not a playbook and was not recorded. Logged off after `Do come again!`.
+
+- Do not move while fighting. A `kill` timeout and `Queued command: <direction>` are not the end of the fight. Guild `slash` and `bash` only after `kill`, and only when a fresh `Gp:` line can pay for one strike. In `discworld-fight-combat-basics`.
+- Naming one weapon stops any other `advance` loop. `fighting.melee.sword` still refused at 2511 xp and stayed at 63. In `discworld-fight-skills-advance`.
+- Sell backpack loot one full name at a time from the south door at the Queen Shelox corner. `one obvious exit` means leave the shop. In `discworld-shop-general`.
+- Do not bounce east/west on Washer Way, do not `journey east` at Hubwards Gate, and do not enter the Widdershins shed. The palace gate is the room whose only exits are southeast and southwest. In `discworld-city-ankh-morpork`.
+
+Workers do not stamp UAT.

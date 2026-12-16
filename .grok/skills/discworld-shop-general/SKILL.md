@@ -48,6 +48,8 @@ Surfaces: **shop, location** (#23, #26 FIX).
 8. Krazzander's Magic Tricks is the south door of the Filigree room with the odd-looking shop (west of the four-exit shop room, toward the Drum). `sell` there prints `What?`. The small north door of the four-exit room (cured head of Queen Shelox) was not entered.
 9. `list` at Thee Filigree Street General Shoppe includes a lightable torch. `buy torch` bought one for 12p. A burnt torch already in the satchel does not light. Take the new one with `get lightable torch from satchel`.
 10. Light only when the room says it is dark (`Something.  It's dark here, isn't it?`): `hold torch` then `light torch`. A street lamp or a fully described indoor room is already lit. `unhold torch` there prints `You extinguish the lightable torch.` and `You put down a lightable torch.` The torch is then in inventory, not on the floor: `get torch` says `Cannot find "torch", no match.` `put torch in satchel` stows it. Do not leave it lit in a lit room.
+11. The selling shop is the south door of the four-exit Filigree room whose prose mentions both the cured head of Queen Shelox (north) and the Mended Drum to the west. That mention is not the pub. `look in backpack`, then `get <full name> from backpack`, then `sell <full name>`. A refusal (`not worth enough`, `no value`, shop full) goes back with `put <item> in backpack`. Keep Creator Collector Cards, receipt slips, and the tea bottle. `inv backpack` is not a command (`See "syntax inv"`).
+12. A room with `one obvious exit` is inside a shop or tent. A parser that only matches `obvious exits` will not see it. Leave by that single exit at once (leatherworking tent on the Plaza of Broken Moons; All Jolson's restaurant east of Turnwise Broadway).
 
 ## UNKNOWN
 

@@ -54,6 +54,13 @@ Move only on a direction in the `obvious exits` line. A compass word that appear
 
 `quests list uncompleted ankh-morpork` on this client still printed the full uncompleted list. Do not treat that print as an area filter.
 
+## LOCKED — Street loops that are not a route
+
+1. Do not reverse the last step, and do not send `look` between moves. The move text is the room. A prefer-list that tries east before continuing west walks back and forth between the Ankh ferry and the first room of Washer Way.
+2. Hubwards Gate: east is the cabbage fields (`journey east`). Do not take it. Northwest returns into the city. A city guard and a street urchin standing together are a group.
+3. The palace gate room lists only southeast and southwest. Southwest opens Palace Guard HQ (Robert Hatchett). "Patrician's Palace" in a distance sentence is not that room. From the Widdershins Broadway shed corner, Upper Broadway is northeast. Southeast is Geremiah Codger's shed (one exit back). Do not stay there.
+4. South from the Endless Street / Vagabond Street junction runs to Hubwards Gate. It is not the way to Filigree Street.
+
 ## UNKNOWN
 
 - Live quest NPC rooms and festival closures — session-specific.
