@@ -189,3 +189,80 @@ Edited `discworld-location-mended-drum`, `discworld-skills-experience`, and
 `discworld-money-currency`. Source: GitHub issues #88–#92.
 
 Workers do not stamp UAT.
+
+## 2026-12-13 — Pumpkin Town and spectator page
+
+Saved-character play on plain TCP port 4242 (menu N). No password in this log.
+
+- Menu N starts in Pumpkin Town. The travel-agency glowing door and `choose` leave town forever. `info` lists the nations and is safe.
+- Combat Crib pumpkin is in the shed, not down in the morgue. A farmer may take the fallen pumpkin before bury.
+- `rescue beetle` moved score from neutral to barely good to good. Sek wants a hand or heart cut from a corpse with a sharp weapon held.
+- Pager must also match `press return` and a split `return to` / `continue`. Command files are UTF-8 with no BOM.
+- Spectator: `tools/spectator.py`, dual-stack port 8765, SSE `/events` (not a timed refresh), gold `>> ` command lines, last 500 lines.
+
+New skills: `discworld-pumpkin-town`, `mud-spectator`. Pointers in `mud-skill`, `discworld-character-creation`, and `harvest-mud-skill`.
+
+Workers do not stamp UAT.
+
+## 2026-12-13 — spectator ANSI colour
+
+The play log keeps SGR sequences. `tools/spectator.py` paints them (16-colour, bold, 256-colour, truecolour) instead of showing the raw codes. Ribbon corner: look each named ribbon; `term xterm256` when the page can paint 256 colours. Still strip escapes before matching command text.
+
+Workers do not stamp UAT.
+
+## 2026-12-13 — Palace Guard join, advance names, Filigree shop
+
+After the one-way door into the Mended Drum. No password in this log.
+
+- Palace Guard lobby route and `join` / `yes` in `discworld-guild-warrior`. Do not go south into the Assassins. Guide page 4 is `open guide to page 4` then `read guide`.
+- `advance melee` does not exist. Use `advance fighting.melee`. Child skills wait on the parent. No money names the pence cost. In `discworld-fight-skills-advance`.
+- Filigree general shop is south of the four-exit dog room. `unhold` then `sell` for a spare of a held item. `value all` before selling worn kit. In `discworld-shop-general`.
+
+Workers do not stamp UAT.
+
+## 2026-12-14 — Errand Runner, Sentimentalist, defence leaves
+
+No password in this log.
+
+- Errand Runner easy parcel and the Gimlet delivery, plus Sentimentalist (Roger, colourful north door, lsay then bing). Listed exits only. In `discworld-city-ankh-morpork`.
+- Dodging and parrying at Hatchett, the lack-of-experience line, and `score` showing experience left. One level each of sword, heavy-sword, flail, axe, polearm, and dagger. In `discworld-fight-skills-advance`.
+
+Workers do not stamp UAT.
+
+## 2026-12-14 — Satchel, Filigree sell, Opera rear
+
+No password in this log. Quiet Leader was not completed.
+
+- Satchel pockets refuse heavy pieces. Too many loose items fumble one. `sell` ignores the satchel until `get <item> from satchel`. The Filigree general shop can be full, and some shoes are not worth enough. Krazzander's shop answers `What?` to `sell`. In `discworld-shop-general`.
+- Opera House rear room on the northeast of Pseudopolis Yard, and the Cheapside to Contract Bridge to Brewer Street to Lower Broadway walk. Do not go west into the Shades from Attic Bee. In `discworld-city-ankh-morpork`.
+
+Workers do not stamp UAT.
+
+## 2026-12-15 — play client, torch, Bacchus
+
+No password in this log. Logged off after `Do come again!`.
+
+- `tools/play_session.py` reads host, port, name, and password from `account.txt` in the working directory, redacts the password, keeps SGR, and queues `cmds.txt`. `[[BLANK]]` and `[[QUITSESSION]]` are client words. One listed exit at a time; do not match `west` inside `southwest`. In `mud-play-session`.
+- Filigree `buy torch` (12p). Light only on `It's dark here`. `unhold torch` extinguishes it into inventory, not onto the floor. In `discworld-shop-general`.
+- Sergeant Bacchus is northwest of the dark courtyard, not Hatchett. He refused new commands at special 7, blocking 8, and weapon 7. In `discworld-guild-warrior`.
+
+Workers do not stamp UAT.
+
+## 2026-12-15 — saved character quit
+
+No password in this log. A skill-level snapshot is not a playbook and was not recorded.
+
+- Saved `quit` still ends on `Do come again!`. Greco says `Well, everything seems to be in order` instead of the guest `not saving for guests` line. The client can stay up after the farewell until `[[QUITSESSION]]`, then exit 0. Do not lock the chimera line. In `mud-skill` and `mud-play-session`.
+
+Workers do not stamp UAT.
+
+## 2026-12-16 — stay in the fight, Filigree pack, palace walk
+
+No password in this log. A skill-level snapshot is not a playbook and was not recorded. Logged off after `Do come again!`.
+
+- Do not move while fighting. A `kill` timeout and `Queued command: <direction>` are not the end of the fight. Guild `slash` and `bash` only after `kill`, and only when a fresh `Gp:` line can pay for one strike. In `discworld-fight-combat-basics`.
+- Naming one weapon stops any other `advance` loop. `fighting.melee.sword` still refused at 2511 xp and stayed at 63. In `discworld-fight-skills-advance`.
+- Sell backpack loot one full name at a time from the south door at the Queen Shelox corner. `one obvious exit` means leave the shop. In `discworld-shop-general`.
+- Do not bounce east/west on Washer Way, do not `journey east` at Hubwards Gate, and do not enter the Widdershins shed. The palace gate is the room whose only exits are southeast and southwest. In `discworld-city-ankh-morpork`.
+
+Workers do not stamp UAT.
